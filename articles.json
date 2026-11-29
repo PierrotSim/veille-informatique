@@ -1,5 +1,19 @@
 [
   {
+    "title": "Traefik Proxy 3.8 Released with a Redesigned Go Plugin Engine",
+    "description": "Source unique · Recoupement non trouvé. La version 3.8 de Traefik Proxy introduit le moteur de plugins expérimental Yaegi v2, la prise en charge de l'API Kubernetes Gateway 1.7 et de nouvelles fonctionnalités de surveillance du trafic.",
+    "source": "Linuxiac",
+    "link": "https://linuxiac.com/traefik-proxy-3-8-released-with-a-redesigned-go-plugin-engine/",
+    "publishedAt": "2026-11-29T20:41:51.000Z"
+  },
+  {
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "description": "Source unique · Recoupement non trouvé. New Balance Japon a annoncé avoir été victime d'une fuite de données impliquant un tiers, qui a entraîné la divulgation de 3,74 millions de dossiers clients provenant de sa boutique en ligne. [...]",
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "publishedAt": "2026-11-29T15:16:42.000Z"
+  },
+  {
     "title": "Rackspace pulls plug on Spot cloud service after security breach",
     "description": "Les clients se lancent dans une course effrénée pour migrer leurs charges de travail et remplacer leurs identifiants compromis",
     "source": "The Register",
