@@ -1,5 +1,19 @@
 [
   {
+    "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+    "description": "Source unique · Recoupement non trouvé. Les préversions d'Aurora intègrent des branches de test isolées ainsi qu'une réplication gérée vers les tables Iceberg à des fins d'analyse",
+    "source": "The Register",
+    "link": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+    "publishedAt": "2026-12-03T18:48:00.000Z"
+  },
+  {
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "description": "Source unique · Recoupement non trouvé. Une faille critique dans CODESYS Control, le logiciel d'exécution utilisé dans les automates programmables (API) de nombreux fabricants, permet à un pirate d'exécuter du code sur un automate sans mot de passe et sans intervention de l'utilisateur. La seule condition requise est un accès réseau aux services en ligne de l'automate, c'est-à-dire à l'interface utilisée pour le programmer et le gérer. Treize des 26…",
+    "source": "The Hacker News",
+    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "publishedAt": "2026-12-03T17:43:10.000Z"
+  },
+  {
     "title": "Traefik Proxy 3.8 Released with a Redesigned Go Plugin Engine",
     "description": "Source unique · Recoupement non trouvé. La version 3.8 de Traefik Proxy introduit le moteur de plugins expérimental Yaegi v2, la prise en charge de l'API Kubernetes Gateway 1.7 et de nouvelles fonctionnalités de surveillance du trafic.",
     "source": "Linuxiac",
