@@ -1,5 +1,19 @@
 [
   {
+    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "description": "Source unique · Recoupement non trouvé. Les pirates informatiques utilisent des frameworks d’intelligence artificielle (IA) autonomes pour attaquer des organismes gouvernementaux, des forces de l’ordre et des infrastructures critiques à travers le monde, a averti aujourd’hui le Federal Bureau of Investigation (FBI) américain. Ces campagnes sont en cours depuis au moins le mois d’octobre. Ces outils automatisent les étapes de l’intrusion, de la reconnaissance au vol de données, mais…",
+    "source": "The Hacker News",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "publishedAt": "2026-12-05T17:28:53.000Z"
+  },
+  {
+    "title": "Arch-Based Omarchy 4.6 Adds Secure Boot, Fortnite, and Local AI Support",
+    "description": "Source unique · Recoupement non trouvé. La version 4.6 d'Omarchy pour Arch prend désormais en charge Fortnite, passe au démarrage via systemd et fait de Google Chrome le navigateur par défaut pour les nouvelles installations.",
+    "source": "Linuxiac",
+    "link": "https://linuxiac.com/arch-based-omarchy-4-6-adds-secure-boot-fortnite-and-local-ai-support/",
+    "publishedAt": "2026-12-05T17:15:22.000Z"
+  },
+  {
     "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
     "description": "Source unique · Recoupement non trouvé. Les préversions d'Aurora intègrent des branches de test isolées ainsi qu'une réplication gérée vers les tables Iceberg à des fins d'analyse",
     "source": "The Register",
