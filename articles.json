@@ -1,5 +1,14 @@
 [
   {
+    "title": "Exchange Server Zero-Day Allows Attackers to Hijack OWA Sessions",
+    "description": "Microsoft a révélé l'existence d'une nouvelle vulnérabilité « zero-day » dans Microsoft Exchange Server, qui fait déjà l'objet d'exploits dans la nature, ce qui a incité l'entreprise à exhorter les administrateurs à mettre en place des mesures d'atténuation d'urgence pendant qu'elle travaille à un correctif définitif. Cette vulnérabilité, référencée sous le numéro CVE-2026-145693, affecte Outlook Web Access (OWA) dans les environnements Exchange sur site…",
+    "source": "Petri",
+    "link": "https://petri.com/exchange-server-zero-day-owa-sessions/",
+    "publishedAt": "2026-12-07T14:21:26.000Z",
+    "corroborationSource": "The Hacker News",
+    "corroborationUrl": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+  },
+  {
     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
     "description": "Source unique · Recoupement non trouvé. Les pirates informatiques utilisent des frameworks d’intelligence artificielle (IA) autonomes pour attaquer des organismes gouvernementaux, des forces de l’ordre et des infrastructures critiques à travers le monde, a averti aujourd’hui le Federal Bureau of Investigation (FBI) américain. Ces campagnes sont en cours depuis au moins le mois d’octobre. Ces outils automatisent les étapes de l’intrusion, de la reconnaissance au vol de données, mais…",
     "source": "The Hacker News",
