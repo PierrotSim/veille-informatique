@@ -1,5 +1,14 @@
 [
   {
+    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "description": "L'Agence américaine pour la cybersécurité et la sécurité des infrastructures (CISA) a ajouté lundi à son catalogue des vulnérabilités connues et exploitées (KEV) une faille de sécurité critique affectant Microsoft Exchange, en invoquant des preuves d'une exploitation active. Cette vulnérabilité, référencée sous le numéro CVE-2026-145693 (score CVSS : 9,3), a été décrite comme une vulnérabilité d'usurpation d'identité affectant…",
+    "source": "The Hacker News",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "publishedAt": "2026-12-08T06:10:57.000Z",
+    "corroborationSource": "Petri",
+    "corroborationUrl": "https://petri.com/exchange-server-zero-day-owa-sessions/"
+  },
+  {
     "title": "Exchange Server Zero-Day Allows Attackers to Hijack OWA Sessions",
     "description": "Microsoft a révélé l'existence d'une nouvelle vulnérabilité « zero-day » dans Microsoft Exchange Server, qui fait déjà l'objet d'exploits dans la nature, ce qui a incité l'entreprise à exhorter les administrateurs à mettre en place des mesures d'atténuation d'urgence pendant qu'elle travaille à un correctif définitif. Cette vulnérabilité, référencée sous le numéro CVE-2026-145693, affecte Outlook Web Access (OWA) dans les environnements Exchange sur site…",
     "source": "Petri",
