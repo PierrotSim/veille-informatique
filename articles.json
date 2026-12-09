@@ -1,5 +1,23 @@
 [
   {
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "description": "Une faille de sécurité critique récemment corrigée affectant ASP.NET classique fait déjà l'objet d'attaques actives dans la nature, moins de 24 heures après sa divulgation publique. La vulnérabilité en question est la CVE-2026-142748 (score CVSS : 9,8), un cas d’exécution de code à distance sans authentification affectant les serveurs Microsoft Internet Information Services (IIS) qui…",
+    "source": "The Hacker News",
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "publishedAt": "2026-12-09T11:26:24.000Z",
+    "corroborationSource": "BleepingComputer",
+    "corroborationUrl": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  {
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "description": "​Ivanti a corrigé une faille de gravité maximale dans ses plateformes de gestion des services informatiques (ITSM) qui pouvait être exploitée pour permettre l'exécution de code à distance sur des systèmes non mis à jour. [...]",
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "publishedAt": "2026-12-09T10:50:25.000Z",
+    "corroborationSource": "The Hacker News",
+    "corroborationUrl": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+  },
+  {
     "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
     "description": "L'Agence américaine pour la cybersécurité et la sécurité des infrastructures (CISA) a ajouté lundi à son catalogue des vulnérabilités connues et exploitées (KEV) une faille de sécurité critique affectant Microsoft Exchange, en invoquant des preuves d'une exploitation active. Cette vulnérabilité, référencée sous le numéro CVE-2026-145693 (score CVSS : 9,3), a été décrite comme une vulnérabilité d'usurpation d'identité affectant…",
     "source": "The Hacker News",
