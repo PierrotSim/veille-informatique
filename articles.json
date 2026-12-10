@@ -1,5 +1,32 @@
 [
   {
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "description": "Une vulnérabilité critique affectant Fortinet FortiManager et FortiAnalyzer fait actuellement l'objet d'une exploitation active dans la nature, a révélé la société. Répertoriée sous le numéro CVE-2026-147577 (score CVSS : 9,6), cette faille correspond à un contournement de l'authentification dans l'interface d'administration. « Une vulnérabilité liée à une authentification incorrecte [CWE-287] dans FortiManager et…",
+    "source": "The Hacker News",
+    "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "publishedAt": "2026-12-10T18:44:25.000Z",
+    "corroborationSource": "BleepingComputer",
+    "corroborationUrl": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+  },
+  {
+    "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+    "description": "Il n'existe pas de solution de contournement, mais un correctif est",
+    "source": "The Register",
+    "link": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+    "publishedAt": "2026-12-10T17:10:00.000Z",
+    "corroborationSource": "BleepingComputer",
+    "corroborationUrl": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  {
+    "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+    "description": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel.",
+    "source": "IT-Connect",
+    "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
+    "publishedAt": "2026-12-10T06:00:37.000Z",
+    "corroborationSource": "The Hacker News",
+    "corroborationUrl": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+  },
+  {
     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
     "description": "Une faille de sécurité critique récemment corrigée affectant ASP.NET classique fait déjà l'objet d'attaques actives dans la nature, moins de 24 heures après sa divulgation publique. La vulnérabilité en question est la CVE-2026-142748 (score CVSS : 9,8), un cas d’exécution de code à distance sans authentification affectant les serveurs Microsoft Internet Information Services (IIS) qui…",
     "source": "The Hacker News",
