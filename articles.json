@@ -1,5 +1,23 @@
 [
   {
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "description": "Plusieurs vulnérabilités critiques dans orjson, une bibliothèque Python très répandue destinée au traitement des données JSON, n'ont toujours pas fait l'objet de correctifs, et des pirates pourraient les exploiter pour obtenir des privilèges supplémentaires, accéder à des informations sensibles et exécuter du code arbitraire. [...]",
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "publishedAt": "2026-12-11T17:48:35.000Z",
+    "corroborationSource": "The Hacker News",
+    "corroborationUrl": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+  },
+  {
+    "title": "Microsoft Issues Out-of-Band NemesIIS Security Update Amid Active Attacks",
+    "description": "Microsoft a publié une mise à jour de sécurité d'urgence hors cycle afin de corriger une vulnérabilité activement exploitée dans Internet Information Services (IIS). Cette mise à jour fait suite à la découverte d'une autre faille critique, baptisée « NemesIIS », que des pirates ont commencé à exploiter peu après la publication par Microsoft de correctifs lors de son cycle « Patch Tuesday » de décembre 2026. La nouvelle…",
+    "source": "Petri",
+    "link": "https://petri.com/microsoft-nemesiis-security-update/",
+    "publishedAt": "2026-12-11T14:49:25.000Z",
+    "corroborationSource": "The Hacker News",
+    "corroborationUrl": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+  },
+  {
     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
     "description": "Une vulnérabilité critique affectant Fortinet FortiManager et FortiAnalyzer fait actuellement l'objet d'une exploitation active dans la nature, a révélé la société. Répertoriée sous le numéro CVE-2026-147577 (score CVSS : 9,6), cette faille correspond à un contournement de l'authentification dans l'interface d'administration. « Une vulnérabilité liée à une authentification incorrecte [CWE-287] dans FortiManager et…",
     "source": "The Hacker News",
