@@ -1,5 +1,19 @@
 [
   {
+    "title": "Bottles 67.12 Improves Windows App Compatibility on Linux",
+    "description": "Source unique · Recoupement non trouvé. La version 67.12 de Bottles ajoute des versions de développement pour ARM64, améliore la compatibilité avec .NET et permet aux utilisateurs d'appliquer des modèles à des « bottles » existantes.",
+    "source": "Linuxiac",
+    "link": "https://linuxiac.com/bottles-67-12-improves-windows-app-compatibility-on-linux/",
+    "publishedAt": "2026-12-13T18:48:54.000Z"
+  },
+  {
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "description": "Source unique · Recoupement non trouvé. Cloudflare retirera son résolveur DNS public 1.1.1.1 de Belgique le 2 janvier 2027, suite à une décision de justice lui imposant de bloquer l'accès aux sites web enfreignant les droits d'auteur. [...]",
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "publishedAt": "2026-12-13T15:26:13.000Z"
+  },
+  {
     "title": "Unpatched critical orjson Python library flaws allow code execution",
     "description": "Plusieurs vulnérabilités critiques dans orjson, une bibliothèque Python très répandue destinée au traitement des données JSON, n'ont toujours pas fait l'objet de correctifs, et des pirates pourraient les exploiter pour obtenir des privilèges supplémentaires, accéder à des informations sensibles et exécuter du code arbitraire. [...]",
     "source": "BleepingComputer",
