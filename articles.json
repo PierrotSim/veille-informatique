@@ -1,5 +1,14 @@
 [
   {
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "description": "Une opération internationale des forces de l'ordre baptisée « Dystopia » a annoncé le démantèlement de l'infrastructure exploitée par Akira, un groupe de ransomware notoire responsable de centaines de victimes à travers le monde et de centaines de millions de dollars de fonds extorqués. Cette opération, menée le 9 décembre 2026, a également conduit à l'arrestation d'un citoyen ukrainien âgé de 25 ans à…",
+    "source": "The Hacker News",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "publishedAt": "2026-12-14T16:52:05.000Z",
+    "corroborationSource": "BleepingComputer",
+    "corroborationUrl": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+  },
+  {
     "title": "Bottles 67.12 Improves Windows App Compatibility on Linux",
     "description": "Source unique · Recoupement non trouvé. La version 67.12 de Bottles ajoute des versions de développement pour ARM64, améliore la compatibilité avec .NET et permet aux utilisateurs d'appliquer des modèles à des « bottles » existantes.",
     "source": "Linuxiac",
